@@ -1,8 +1,10 @@
+# Get started
+
 Navigate to The Things Network Community Edition [console](https://eu1.cloud.thethings.network/console/)
 and create a new application dedicated to LoRa communicators. Navigate to the
 newly created application and go to "Payload formatters", "Uplink". Choose
 Javascript as the "Formatter type", and paste the content of
-[ttn_v3_uplink_payload_formatter.js](https://github.com/HouzuoGuo/hzgl-lora-communicator/blob/master/ttn_v3_uplink_payload_formatter.js)
+[`ttn_v3_uplink_payload_formatter.js`](https://github.com/HouzuoGuo/hzgl-lora-communicator/blob/master/ttn_v3_uplink_payload_formatter.js)
 into the "Formatter parameter" text area.
 
 Next, navigate to "End devices" and create a new end device:
