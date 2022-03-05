@@ -13,7 +13,7 @@ Next, navigate to "End devices" and create a new end device:
 - Frequency plan: choose `Europe 863-870 MHz (SF9 for RX2 - recommended)`.
 - LoRaWAN version: choose `MAC V1.0.3`.
 - LoRaWAN class capabilities: unselect `Supports class B` and unselect `Supports class C`.
-  * This is a class A device.
+  * The communicator is a class A device.
 - Regional Parameters version: choose `PHY V1.0.3 REV A`.
 - Click "Show advanced activation, LoRaWAN class and cluster settings".
 - Activation mode: choose `Activation by personalization (ABP)`.
