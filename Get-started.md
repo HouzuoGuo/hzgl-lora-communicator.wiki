@@ -11,8 +11,8 @@ Next, navigate to "End devices" and create a new end device:
 
 - Skip selecting a brand for this device. Go to manual device registration.
 - Frequency plan: choose `Europe 863-870 MHz (SF9 for RX2 - recommended)`.
-- LoRaWAN version: choose `MAC V1.0.2`.
-- Regional Parameters version: choose `PHY V1.0.2 REV B`
+- LoRaWAN version: choose `MAC V1.0.3`.
+- Regional Parameters version: choose `PHY V1.0.3 REV A`.
 - Click "Show advanced activation, LoRaWAN class and cluster settings".
 - Activation mode: choose `Activation by personalization (ABP)`.
   * As of December 2021, the software does not yet support OTAA.
@@ -22,12 +22,12 @@ Next, navigate to "End devices" and create a new end device:
 - Resets frame counters: check (yes).
 - Rx2 data rate: enter `3`
   * The data rate number matches the combination of 125KHz bandwidth and
-    spreading factor 9, which was previously picked in the frequency plan.
-- Rx2 frequency: enter `869525000`.
-- Factory preset frequencies, enter `867100000`, `867300000`, `867500000`,
-  `867700000`, `867900000`, `868100000`, `868300000`, `868500000`, one in each
+    spreading factor 9, which correctly corresponds to the frequency plan choice.
+- Rx2 frequency: enter `869.525 MHz`.
+- Factory preset frequencies, enter `868100000`, `868300000`, `868500000`,
+  `867100000`, `867300000`, `867500000`, `867700000`, `867900000`, one in each
   text box.
-- End device ID: enter a recognisable name for the device.
+- End device ID: enter a recognisable name for the device as you like.
 
 Click the "Generate" button next to DevEUI, Device address, AppSKey, and NwkSKey.
 Next, view the newly created device and go to "General settings", expand
@@ -41,16 +41,16 @@ from the following configuration:
 - Rx1 and desired data rate offset: `0`
 - Resets frame counters: yes
 - Rx2 and desired data rate index: `3`
-- Rx2 and desired frequency: `869525000`
+- Rx2 and desired frequency: `869.525 MHz`
 - Maximum and desired duty cycle: `100%`
-- Factory preset frequencies: `867100000`, `867300000`, `867500000`,
-  `867700000`, `867900000`, `868100000`, `868300000`, `868500000`
-- Status count periodicity: `200`
-- Status time periodicity: `86400`
-- Use ADR: no
+- Factory preset frequencies: `868100000`, `868300000`, `868500000`,
+  `867100000`, `867300000`, `867500000`, `867700000`, `867900000`, one in each text box.
+- Status count periodicity: `200 messages`
+- Status time periodicity: `86400 seconds`
+- Use adaptive data rate (ADR): no
 
 All of the parameters must match - otherwise there is a high likelihood of not
-being able to transmit of receive text messages!
+being able to transmit or receive text messages!
 
 Clone the repository and create a new text file `include/lorawan_creds.h` with
 the following content:
