@@ -11,13 +11,13 @@ To turn it off, hold the PWR button for four seconds.
 The home page displays how long it has been since the last check-in (last
 transmission), as well as the latest received message (if any).
 
-TODO: explain how to use laitos to send downlink message.
+TODO: explain how to use [laitos](https://github.com/HouzuoGuo/laitos/wiki/%5BWeb-service%5D-the-things-network-LORA-tracker-integration) to send downlink message.
 
 <img src="https://github.com/HouzuoGuo/hzgl-lora-communicator/raw/master/media/bi-direction-messages.png" />
 
 ## Send outgoing message ("Type a message in morse")
 
-TODO: explain how this works with laitos, and explain how the next screen (send
+TODO: explain how this works with [laitos](https://github.com/HouzuoGuo/laitos/wiki/%5BWeb-service%5D-the-things-network-LORA-tracker-integration), and explain how the next screen (send
 command) works with laitos.
 
 <img src="https://github.com/HouzuoGuo/hzgl-lora-communicator/raw/master/media/type-outgoing-message-in-morse.png" />
